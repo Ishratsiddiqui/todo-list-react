@@ -11,3 +11,21 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+
+
+
+  /* *{
+    border: 2px solid grey;
+    padding-left: 30px;
+    font-weight: 400;
+    background-color: #1f1f1f;
+    color: #fff;
+  }
+   input:focus,
+   button:focus{
+    outline: none;
+   }
+   .text-complete,.text-edit,.text-delete,.textsave{
+    padding: 5px;
+   } */
